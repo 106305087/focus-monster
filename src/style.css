@@ -1,0 +1,57 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --paper:      #F4EEDC;
+  --paper-2:    #EDE5CB;
+  --paper-3:    #FBF6E6;
+  --paper-card: #E9E3CC;
+  --grid-line:  rgba(20,16,8,.07);
+
+  --ink:   #14110A;
+  --ink-2: #2B2620;
+  --ink-3: #6B6358;
+  --ink-4: #9E9788;
+
+  --m-green:  #1F7A3D;
+  --m-red:    #E03A2F;
+  --m-yellow: #F5C518;
+  --m-blue:   #1856E6;
+  --m-purple: #7A3FD9;
+  --m-orange: #F2A23A;
+  --m-mint:   #2BB673;
+  --m-pink:   #FF4F8B;
+
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-lg:   22px;
+  --r-xl:   32px;
+  --r-pill: 999px;
+
+  --shadow-pop:    4px 4px 0 0 var(--ink);
+  --shadow-pop-lg: 6px 6px 0 0 var(--ink);
+  --shadow-pop-xl: 10px 10px 0 0 var(--ink);
+
+  --f-display: "Bagel Fat One", system-ui, sans-serif;
+  --f-text:    "Space Grotesk", system-ui, sans-serif;
+  --f-mono:    "JetBrains Mono", ui-monospace, monospace;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    repeating-linear-gradient(var(--grid-line) 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(90deg, var(--grid-line) 0 1px, transparent 1px 24px);
+  background-attachment: fixed;
+}
+
+#app { min-height: 100vh; }
+
+button { cursor: pointer; }
